@@ -1,0 +1,4 @@
+backups/
+work/
+work-old-*/
+__pycache__/
