@@ -29,6 +29,21 @@ The first time you connect, put the headset on and accept **Allow USB debugging*
 
 Start small: change one value, then check it in the game.
 
+## Windows
+
+Use `h3vr-win-save.py` instead. It has the same commands and works on its own, without the other files. It was tested with Windows Python and `adb.exe` under Wine, but not yet on a real Windows PC.
+
+1. Install [Python](https://www.python.org/downloads/windows/).
+2. Download [Android SDK Platform-Tools](https://developer.android.com/tools/releases/platform-tools) and unzip it next to the script, so that `platform-tools\adb.exe` exists. Skip this if `adb` is already on your `PATH`.
+3. If the headset is not found, install the [Meta Quest ADB driver](https://developers.meta.com/horizon/downloads/package/oculus-adb-drivers/).
+4. Double-click `h3vr-win-save.py`, or run it in a terminal:
+
+   ```bat
+   py h3vr-win-save.py
+   ```
+
+For the other commands, replace `./h3vr2-save.py` with `py h3vr-win-save.py`, for example `py h3vr-win-save.py restore latest`.
+
 ## Commands
 
 | Command | What it does |
